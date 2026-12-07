@@ -1,0 +1,13 @@
+supergraph:
+    path: /graphql
+    listen: 0.0.0.0:4000
+    query_planning:
+        # Greedy incremental query planner with step-based entity batching
+        # from https://github.com/rhino88/apollo-router/pull/3.
+        # Defaults: merge: slack.
+        incremental_planner:
+            enabled: true
+            strategy: greedy
+traffic_shaping:
+    all:
+        deduplicate_query: true
