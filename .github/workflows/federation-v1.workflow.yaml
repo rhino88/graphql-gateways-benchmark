@@ -23,6 +23,7 @@ jobs:
           - apollo-router
           - apollo-router-v3
           - apollo-router-v3-incremental
+          - apollo-router-v3-greedy
           - hive-gateway
           - hive-gateway-router-runtime
           - hive-router
@@ -127,6 +128,7 @@ jobs:
           - apollo-router
           - apollo-router-v3
           - apollo-router-v3-incremental
+          - apollo-router-v3-greedy
           - hive-gateway
           - hive-gateway-router-runtime
           - hive-router
@@ -163,6 +165,7 @@ jobs:
           - apollo-router
           - apollo-router-v3
           - apollo-router-v3-incremental
+          - apollo-router-v3-greedy
           - hive-gateway
           - hive-gateway-router-runtime
           - hive-router
@@ -201,6 +204,7 @@ jobs:
           - apollo-router
           - apollo-router-v3
           - apollo-router-v3-incremental
+          - apollo-router-v3-greedy
           - hive-gateway
           - hive-gateway-router-runtime
           - hive-router
